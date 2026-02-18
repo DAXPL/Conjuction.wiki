@@ -1,68 +1,36 @@
 # Gameplay and Mechanics
 
 ## Gameplay
+> Player needs to create a **perfect** potion
 
-### Game Progression
 
-### Mission/Challenge Structure
+## Items
+* Nuts
+* ...
+* ...
+* ...
+* ...
+* ...
 
-### Puzzle Structure
+## Actions
+#### Picking Up, Carrying, Dropping, Cutting, Drinking
 
-### Objectives
-> What are the objectives of the game?
+## Alchemy and Potion Crafting
+>The potion brewing system works by adding up and changing the values of potion with each ingredient.
 
-### Play Flow
-> How does the game flow for the game player?
+#### Ingredients and Properties
+Each ingredient has different values for its properties, such as:
+* **Effect**: How strong the potion is and what it does.
+* **Color**: A number that changes the final color of the potion.
+* **Glowing**: Sets if the potion glows in the dark.
+* **Visuals**: Extra details like how much steam comes off it or particle effects.
 
-## Mechanics
-> What are the rules to the game, both implicit and explicit.  This is the model of the universe that the game works under.  Think of it as a simulation of a world, how do all the pieces interact?  This actually can be a very large section.
+#### Brewing Process
+1. **Adding Ingredients**: When you put ingredients in the cauldron, the potion values are added or subtracted based on the ingredient values.
+2. **Prep Modifiers**: Preparing ingredients (like chopping or crushing them) changes their values. For example, chopped ingredients might make the color stronger.
+3. **Final Result**: After the player decides he added all ingredients, the potion is being made with the final values.
 
-### Physics
-> How does the physical universe work?
+#### Visual Effects
+The potion properties are shown by how it looks:
+* **Color**, **Steam**, **Particles**, **Transparency**, **Glowing**.
 
-### Movement
-
-#### General Movement
-
-#### Other Movement
-
-### Objects
-
-#### Picking up Objects
-
-#### Moving Objects
-
-### Actions
-
-#### Switches and Buttons
-
-#### Picking Up, Carrying and Dropping
-
-#### Talking
-
-#### Reading
-
-### Combat
-> If there is combat or even conflict, how is this specifically modeled?
-
-### Economy
-> What is the economy of the game? How does it work?
-
-## Screen Flow
-
-### Screen Flow Chart
-> A graphical description of how each screen is related to every other
-
-### Screen Descriptions
-> What is the purpose of each screen?
-
-#### Main Menu Screen
-
-#### Options Screen
-
-## Game Options
-> What are the options and how do they affect game play and mechanics?
-
-## Replaying and Saving
-
-## Cheats and Easter Eggs
